@@ -1,4 +1,85 @@
 {
   "schema": "classroom50/scores/v1",
-  "assignments": {}
+  "assignments": {
+    "inf01120-20262-final": {
+      "type": "team",
+      "entries": [],
+      "collected_at": "2026-11-22T21:37:01Z",
+      "detected": [
+        {
+          "owner": "group-1",
+          "count": 88,
+          "latest_datetime": "2026-11-20T19:13:45Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "dahmerlucas",
+            "ederjunior-06",
+            "elsilvadev",
+            "leonidaslaufer",
+            "ricardokonig"
+          ],
+          "team_slug": "classroom50-group-cc35dde86ec61551-1"
+        },
+        {
+          "owner": "group-2",
+          "count": 64,
+          "latest_datetime": "2026-11-21T01:19:30Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "dotoves",
+            "feliperomedes",
+            "gabrielfinkler",
+            "p0t1c5",
+            "rafaelsilvacalil-design"
+          ],
+          "team_slug": "classroom50-group-cc35dde86ec61551-2"
+        },
+        {
+          "owner": "group-4",
+          "count": 84,
+          "latest_datetime": "2026-11-22T05:11:06Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "andrezzapatatasricardo",
+            "gusxnt",
+            "mpoesnt",
+            "otxro",
+            "v1cntz"
+          ],
+          "team_slug": "classroom50-group-cc35dde86ec61551-4"
+        },
+        {
+          "owner": "group-5",
+          "count": 50,
+          "latest_datetime": "2026-11-21T02:46:47Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "elduris",
+            "programadorsovietico",
+            "tadeu-inf",
+            "yurifrank"
+          ],
+          "team_slug": "classroom50-group-cc35dde86ec61551-5"
+        },
+        {
+          "owner": "group-7",
+          "count": 21,
+          "latest_datetime": "2026-11-20T22:20:04Z",
+          "late": false,
+          "kind": "commit",
+          "member_usernames": [
+            "bielmsilveira",
+            "caetanokich",
+            "gustavostaevie",
+            "joaohypo"
+          ],
+          "team_slug": "classroom50-group-cc35dde86ec61551-7"
+        }
+      ]
+    }
+  }
 }
